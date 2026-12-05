@@ -1,115 +1,181 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Free Invoicing &amp; Bookkeeping Software | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/home.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://www.invoicevelo.com/product/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/product.png</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.invoicevelo.com/solutions.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/solutions.png</image:loc></image:image>
-  </url>
+  <!-- Pricing: Free Plan &amp; Pro at $9.99/month | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/pricing.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/pricing.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/pricing.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+  </url>
+  <!-- Features: Invoices, Expenses &amp; Reports | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/product/</loc>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/pricing.png</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/product.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://www.invoicevelo.com/contact.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/contact.png</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.invoicevelo.com/product/dashboard.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/dashboard.png</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.invoicevelo.com/product/estimates.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/estimates.png</image:loc></image:image>
-  </url>
+  <!-- Online Invoicing Software with Sales Tax | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/invoices.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/invoices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/invoices.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/invoices.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
+  <!-- Estimate Software: Quotes to Invoices | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/product/estimates.html</loc>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/estimates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/estimates.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/estimates.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+  </url>
+  <!-- Customer Management &amp; Tax Exemptions | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/customers.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/customers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/customers.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/customers.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
+  <!-- Income &amp; Expense Tracker by Schedule C | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/income-expenses.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/income-expenses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/income-expenses.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/income-expenses.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
+  <!-- Vendor Management &amp; 1099-NEC Tracking | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/vendors.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/vendors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/vendors.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/vendors.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
+  <!-- Products &amp; Services Catalog with Margins | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/products.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/products.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/products.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/products.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
+  <!-- Materials Tracking &amp; Job Costing | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/materials.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/materials.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/materials.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/materials.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
+  <!-- Small Business Profit Dashboard | InvoiceVelo -->
   <url>
-    <loc>https://www.invoicevelo.com/product/reminders.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/reminders.png</image:loc></image:image>
+    <loc>https://www.invoicevelo.com/product/dashboard.html</loc>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/dashboard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/dashboard.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/dashboard.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
+  <!-- Cash Flow Analytics &amp; Projections | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/analytics.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/analytics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/analytics.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/analytics.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
+  <!-- P&amp;L, A/R Aging, Sales Tax &amp; 1099 Reports | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/reports.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/reports.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/reports.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/reports.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+  </url>
+  <!-- Automatic Overdue Invoice Reminders | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/product/reminders.html</loc>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/reminders.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/reminders.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/reminders.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+  </url>
+  <!-- Invoicing for Contractors &amp; Freelancers | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/solutions.html</loc>
+    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/solutions.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/solutions.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+  </url>
+  <!-- Contact InvoiceVelo: Sales, Support &amp; Billing Questions -->
+  <url>
+    <loc>https://www.invoicevelo.com/contact.html</loc>
+    <lastmod>2026-12-05T22:20:39+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/contact.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/contact.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
 </urlset>

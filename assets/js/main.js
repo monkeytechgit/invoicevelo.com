@@ -1131,7 +1131,7 @@
       out.classList.toggle("pro", pro);
       plan.textContent = pro ? "Pro — $9.99/mo" : "Free — $0";
       why.textContent = pro
-        ? "Because " + reasons.join(", ") + ". Start with the 14-day Pro trial, no card needed."
+        ? "Because " + reasons.join(", ") + ". Start with the 14-day Pro trial: you pay nothing if you cancel before it ends."
         : "Up to 5 estimates and invoices a month, unlimited customers, products and expenses. Upgrade any time.";
       if (cta) {
         cta.className = "btn po-cta " + (pro ? "btn-light" : "btn-ink");
