@@ -5666,3 +5666,36 @@ body {
   margin-top: -66px;
   max-width: 330px;
 }
+
+/* Blog photos (CC0 stock photography) */
+.pc-img img {
+  object-position: center;
+}
+.post-card.big .pc-img img {
+  position: absolute;
+  inset: 0;
+}
+.post-card.big .pc-img {
+  position: relative;
+}
+.post-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  border-radius: 24px;
+  background: #f1f2f4;
+}
+.post-photo {
+  margin: 2.2em 0;
+}
+.post-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 18px;
+  background: #f1f2f4;
+}
