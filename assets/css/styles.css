@@ -4818,22 +4818,10 @@ a.tag:hover {
 .hero-v2.home .word-swap {
   margin-inline: 0;
 }
-/* The product sits level with the copy and runs off the right edge of the
-   page. Its left side fades in from white, the rest stays fully visible. */
+/* The live components sit level with the copy, inside the same side margins. */
 .hv2-stage {
   position: relative;
-  margin-right: calc(-1 * max(var(--gutter), (100vw - var(--container)) / 2));
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.35) 10%, #000 30%, #000 100%);
-  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.35) 10%, #000 30%, #000 100%);
-}
-.hv2-stage .shot {
-  border-radius: 20px 0 0 20px;
-  border-right: 0;
-}
-.hv2-stage .shot img {
-  aspect-ratio: 16 / 11;
-  object-fit: cover;
-  object-position: top left;
+  min-width: 0;
 }
 [data-reveal="slide"] {
   transform: translateX(56px);
@@ -4956,11 +4944,6 @@ a.tag:hover {
 @media (max-width: 960px) {
   .hv2-grid {
     grid-template-columns: 1fr;
-  }
-  .hv2-stage {
-    margin-right: calc(var(--gutter) * -1);
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 100%);
-    mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 100%);
   }
 }
 @media (max-width: 860px) {
@@ -5416,4 +5399,270 @@ a.tag:hover {
 html,
 body {
   overflow-x: clip;
+}
+
+/* =====================================================================
+   Live hero components
+   ===================================================================== */
+.hx {
+  position: relative;
+  padding: clamp(20px, 3vw, 36px) clamp(16px, 2.4vw, 28px) clamp(28px, 4vw, 48px) clamp(28px, 4.4vw, 64px);
+}
+/* soft panel behind the components: fades in from left to right */
+.hx-back {
+  position: absolute;
+  inset: 0;
+  border-radius: 28px;
+  background: #f4f5f8;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.5) 22%, #000 55%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.5) 22%, #000 55%);
+}
+.hx-back i {
+  position: absolute;
+  left: 6%;
+  height: 10px;
+  border-radius: 6px;
+  background: #e8eaf0;
+}
+.hx-back i:nth-child(1) { top: 9%; width: 22%; height: 14px; }
+.hx-back i:nth-child(2) { top: 16%; width: 38%; }
+.hx-back i:nth-child(3) { top: 74%; width: 30%; }
+.hx-back i:nth-child(4) { top: 81%; width: 44%; }
+.hx-back i:nth-child(5) { top: 88%; width: 26%; }
+.hx-main {
+  position: relative;
+  z-index: 1;
+}
+.hx-main > .w,
+.hx-main > .w-stage > .w,
+.hx-main > .kpis {
+  background-clip: padding-box;
+}
+.hx-side {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  bottom: 0;
+  width: min(320px, 62%);
+  animation: hx-float 7s ease-in-out 1.4s infinite;
+}
+@keyframes hx-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.hx .w,
+.hx .kpi,
+.hx .toast,
+.hx .hx-card {
+  box-shadow: none !important;
+}
+.hx .w-stage {
+  padding: 0;
+  min-height: 0;
+}
+/* home / dashboard: the four tiles in a 2 x 2 grid */
+.hx .hx-kpis {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.hx .hx-kpis .kpi {
+  min-height: 168px;
+  border-radius: 22px;
+  padding: 18px 18px 0;
+}
+.hx .hx-kpis .kpi-value {
+  font-size: clamp(24px, 2.3vw, 32px);
+}
+.hx .hx-kpis .kpi svg {
+  width: calc(100% + 36px);
+  margin-left: -18px;
+}
+/* leave room under the main component so the small card only overlaps its edge */
+.hx.has-side {
+  padding-bottom: 108px;
+}
+.hx.kpi-stage {
+  padding-bottom: 118px;
+}
+/* invoice list: only the columns that matter at this size */
+.hx [data-widget="invoice-list"] .tbl th:nth-child(3),
+.hx [data-widget="invoice-list"] .tbl td:nth-child(3),
+.hx [data-widget="invoice-list"] .tbl th:nth-child(4),
+.hx [data-widget="invoice-list"] .tbl td:nth-child(4),
+.hx [data-widget="invoice-list"] .tbl th:nth-child(5),
+.hx [data-widget="invoice-list"] .tbl td:nth-child(5),
+.hx [data-widget="invoice-list"] .tbl th:nth-child(8),
+.hx [data-widget="invoice-list"] .tbl td:nth-child(8) {
+  display: none;
+}
+.hx .tbl-wrap {
+  overflow: hidden;
+}
+
+/* small cards */
+.hx-card {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+.hx-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hx-ic {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+}
+.hx-ic .ms { font-size: 26px; }
+.hx-ic.blue { color: var(--tile-blue); }
+.hx-ic.orange { color: var(--tile-orange); }
+.hx-ic.green { color: var(--success); }
+.hx-ic.dark { color: var(--ink); }
+.hx-t {
+  min-width: 0;
+  flex: 1;
+}
+.hx-t strong,
+.hx-k strong {
+  display: block;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hx-t span,
+.hx-k span,
+.hx-k em {
+  display: block;
+  font-size: 12.5px;
+  font-style: normal;
+  color: var(--text-2);
+}
+.hx-k strong {
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  margin: 2px 0;
+}
+.hx-check { color: var(--success); display: inline-flex; }
+.hx-check .ms { font-size: 24px; }
+.hx-pill {
+  position: relative;
+  display: inline-grid;
+  font-size: 12px;
+  font-weight: 600;
+}
+.hx-pill b {
+  grid-area: 1 / 1;
+  padding: 4px 10px;
+  border-radius: 999px;
+  text-align: center;
+  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+}
+.hx-pill .sent { background: #eef1fe; color: var(--primary); }
+.hx-pill .paid { background: #e8f6ee; color: #1f7a45; opacity: 0; transform: scale(0.8); }
+.hx-bal {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 12.5px;
+  color: var(--text-2);
+}
+.hx-bal strong {
+  font-size: 20px;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+.hx-track {
+  position: relative;
+  height: 6px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: #eef0f4;
+}
+.hx-track i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  border-radius: inherit;
+  background: var(--primary);
+  transition: width 1.4s var(--ease) 0.4s;
+}
+.hx-track.green i { background: var(--success); }
+.hx-track.over i { background: var(--primary); }
+.hx-track b {
+  position: absolute;
+  top: -3px;
+  width: 2px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--ink);
+  opacity: 0.35;
+}
+.is-in .hx-track i { width: var(--w, 0); }
+/* the invoice card: balance runs down, the bar fills and the pill turns Paid */
+.is-in .hx-pay .hx-track i { width: 100%; transition-duration: 2.6s; background: var(--success); }
+.is-in .hx-pay .hx-pill .sent { opacity: 0; transform: scale(0.8); transition-delay: 2.8s; }
+.is-in .hx-pay .hx-pill .paid { opacity: 1; transform: none; transition-delay: 2.8s; }
+
+/* vendors: progress toward the 1099-NEC threshold */
+.hx-v {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.hx-v:first-of-type { border-top: 0; }
+.hx-vt strong { display: block; font-size: 14px; }
+.hx-vt span { font-size: 12.5px; color: var(--text-2); }
+.hx-va { font-size: 14px; }
+.hx-v .hx-track { grid-column: 1 / -1; margin-top: 4px; }
+.hx-v .hx-track i { transition-delay: calc(0.3s + var(--i, 0) * 0.15s); }
+
+@media (max-width: 960px) {
+  .hx {
+    padding-left: clamp(16px, 4vw, 28px);
+  }
+}
+@media (max-width: 560px) {
+  .hx-side {
+    position: relative;
+    width: auto;
+    margin-top: 12px;
+    animation: none;
+  }
+  .hx.kpi-stage,
+  .hx.has-side {
+    padding-bottom: clamp(20px, 3vw, 36px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hx-side { animation: none; }
+}
+.hx .tbl {
+  min-width: 0;
+  width: 100%;
+}
+.hx [data-widget="invoice-list"] .tbl th,
+.hx [data-widget="invoice-list"] .tbl td {
+  padding-inline: 8px;
+  white-space: nowrap;
+}
+.hx [data-widget="invoice-list"] .tbl td:nth-child(2) .ellipsis {
+  max-width: 130px;
+}
+/* in heroes, status toasts sit on the top edge instead of covering titles */
+.hx .toast.w-float {
+  top: 0 !important;
+  right: 18px !important;
+  margin-top: -66px;
+  max-width: 330px;
 }

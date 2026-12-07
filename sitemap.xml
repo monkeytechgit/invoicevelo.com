@@ -12,7 +12,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/home.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
   </url>
   <!-- Pricing: Free Plan &amp; Pro at $9.99/month | InvoiceVelo -->
   <url>
@@ -35,7 +34,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/product.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home-full.webp</image:loc></image:image>
   </url>
   <!-- Invoicing for Contractors &amp; Freelancers | InvoiceVelo -->
   <url>
@@ -47,7 +45,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/solutions.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/solutions.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers.webp</image:loc></image:image>
   </url>
   <!-- Small Business Invoicing &amp; Bookkeeping Blog | InvoiceVelo -->
   <url>
@@ -86,7 +83,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/analytics.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/analytics.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
   </url>
   <!-- Customer Management &amp; Tax Exemptions | InvoiceVelo -->
   <url>
@@ -98,7 +94,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/customers.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/customers.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers.webp</image:loc></image:image>
   </url>
   <!-- Small Business Profit Dashboard | InvoiceVelo -->
   <url>
@@ -110,7 +105,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/dashboard.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/dashboard.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
   </url>
   <!-- Estimate Software: Quotes to Invoices | InvoiceVelo -->
   <url>
@@ -133,7 +127,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/income-expenses.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/income-expenses.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income.webp</image:loc></image:image>
   </url>
   <!-- Online Invoicing Software with Sales Tax | InvoiceVelo -->
   <url>
@@ -145,7 +138,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/invoices.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/invoices.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
   </url>
   <!-- Materials Tracking &amp; Job Costing | InvoiceVelo -->
   <url>
@@ -157,7 +149,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/materials.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/materials.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
   </url>
   <!-- Products &amp; Services Catalog with Margins | InvoiceVelo -->
   <url>
@@ -169,7 +160,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/products.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/products.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
   </url>
   <!-- Automatic Overdue Invoice Reminders | InvoiceVelo -->
   <url>
@@ -181,7 +171,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/reminders.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/reminders.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
   </url>
   <!-- P&amp;L, A/R Aging, Sales Tax &amp; 1099 Reports | InvoiceVelo -->
   <url>
@@ -193,7 +182,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/reports.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/reports.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
   </url>
   <!-- Vendor Management &amp; 1099-NEC Tracking | InvoiceVelo -->
   <url>
@@ -205,7 +193,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/vendors.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/vendors.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
   </url>
   <!-- Form 1099-NEC: A Small Business Guide | InvoiceVelo -->
   <url>
