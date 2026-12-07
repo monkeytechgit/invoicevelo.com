@@ -1131,11 +1131,11 @@
       out.classList.toggle("pro", pro);
       plan.textContent = pro ? "Pro — $9.99/mo" : "Free — $0";
       why.textContent = pro
-        ? "Because " + reasons.join(", ") + ". Start with the 14-day Pro trial: you pay nothing if you cancel before it ends."
+        ? "Because " + reasons.join(", ") + ". Start with the 7-day Pro trial: you pay nothing if you cancel before it ends."
         : "Up to 5 estimates and invoices a month, unlimited customers, products and expenses. Upgrade any time.";
       if (cta) {
         cta.className = "btn po-cta " + (pro ? "btn-light" : "btn-ink");
-        cta.querySelector("span").textContent = pro ? "Start 14-day Pro trial" : "Start free";
+        cta.querySelector("span").textContent = pro ? "Start 7-day Pro trial" : "Start free";
       }
     }
     range.addEventListener("input", update);
@@ -1181,4 +1181,62 @@
   $$("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();
   });
+})();
+
+/* Blog: topic filter on the index, active section in the article table of contents. */
+(function () {
+  "use strict";
+  var bar = document.querySelector("[data-blog-filter]");
+  var list = document.querySelector("[data-blog-list]");
+  if (bar && list) {
+    var empty = document.querySelector("[data-blog-empty]");
+    var apply = function (cat) {
+      var shown = 0;
+      Array.prototype.forEach.call(bar.querySelectorAll("button"), function (b) {
+        var on = b.getAttribute("data-cat") === cat;
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      Array.prototype.forEach.call(list.children, function (card) {
+        var show = cat === "all" || card.getAttribute("data-cat") === cat;
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    };
+    bar.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-cat]");
+      if (b) apply(b.getAttribute("data-cat"));
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-jump-cat]"), function (a) {
+      a.addEventListener("click", function () {
+        apply(a.getAttribute("data-jump-cat"));
+      });
+    });
+    var h = location.hash.replace("#", "");
+    if (h && bar.querySelector('[data-cat="' + h + '"]')) apply(h);
+  }
+
+  var toc = document.querySelector(".toc");
+  if (toc && "IntersectionObserver" in window) {
+    var links = {};
+    Array.prototype.forEach.call(toc.querySelectorAll("a"), function (a) {
+      links[a.getAttribute("href").slice(1)] = a;
+    });
+    var io = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting && links[en.target.id]) {
+            Object.keys(links).forEach(function (k) {
+              links[k].classList.toggle("on", k === en.target.id);
+            });
+          }
+        });
+      },
+      { rootMargin: "-20% 0px -70% 0px" }
+    );
+    Array.prototype.forEach.call(document.querySelectorAll(".prose h2[id]"), function (h2) {
+      io.observe(h2);
+    });
+  }
 })();

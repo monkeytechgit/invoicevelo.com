@@ -5,19 +5,20 @@
   <!-- Free Invoicing &amp; Bookkeeping Software | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/home.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
   </url>
   <!-- Pricing: Free Plan &amp; Pro at $9.99/month | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/pricing.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/pricing.html"/>
@@ -27,29 +28,94 @@
   <!-- Features: Invoices, Expenses &amp; Reports | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/product.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home-full.webp</image:loc></image:image>
   </url>
-  <!-- Online Invoicing Software with Sales Tax | InvoiceVelo -->
+  <!-- Invoicing for Contractors &amp; Freelancers | InvoiceVelo -->
   <url>
-    <loc>https://www.invoicevelo.com/product/invoices.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <loc>https://www.invoicevelo.com/solutions.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/invoices.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/invoices.html"/>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/invoices.png</image:loc></image:image>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/solutions.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/solutions.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers.webp</image:loc></image:image>
+  </url>
+  <!-- Small Business Invoicing &amp; Bookkeeping Blog | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/blog.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers.webp</image:loc></image:image>
+  </url>
+  <!-- Cash Flow Analytics &amp; Projections | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/product/analytics.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/analytics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/analytics.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/analytics.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+  </url>
+  <!-- Customer Management &amp; Tax Exemptions | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/product/customers.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/customers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/customers.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/customers.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers.webp</image:loc></image:image>
+  </url>
+  <!-- Small Business Profit Dashboard | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/product/dashboard.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/dashboard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/dashboard.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/dashboard.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
   </url>
   <!-- Estimate Software: Quotes to Invoices | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/estimates.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/estimates.html"/>
@@ -57,120 +123,1287 @@
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/estimates.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
   </url>
-  <!-- Customer Management &amp; Tax Exemptions | InvoiceVelo -->
-  <url>
-    <loc>https://www.invoicevelo.com/product/customers.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/customers.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/customers.html"/>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/customers.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-  </url>
   <!-- Income &amp; Expense Tracker by Schedule C | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/income-expenses.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/income-expenses.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/income-expenses.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/income-expenses.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income.webp</image:loc></image:image>
   </url>
-  <!-- Vendor Management &amp; 1099-NEC Tracking | InvoiceVelo -->
+  <!-- Online Invoicing Software with Sales Tax | InvoiceVelo -->
   <url>
-    <loc>https://www.invoicevelo.com/product/vendors.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <loc>https://www.invoicevelo.com/product/invoices.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/vendors.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/vendors.html"/>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/vendors.png</image:loc></image:image>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/invoices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/invoices.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/invoices.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-  </url>
-  <!-- Products &amp; Services Catalog with Margins | InvoiceVelo -->
-  <url>
-    <loc>https://www.invoicevelo.com/product/products.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/products.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/products.html"/>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/products.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
   </url>
   <!-- Materials Tracking &amp; Job Costing | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/materials.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/materials.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/materials.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/materials.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
   </url>
-  <!-- Small Business Profit Dashboard | InvoiceVelo -->
+  <!-- Products &amp; Services Catalog with Margins | InvoiceVelo -->
   <url>
-    <loc>https://www.invoicevelo.com/product/dashboard.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <loc>https://www.invoicevelo.com/product/products.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/dashboard.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/dashboard.html"/>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/dashboard.png</image:loc></image:image>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/products.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/products.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/products.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
   </url>
-  <!-- Cash Flow Analytics &amp; Projections | InvoiceVelo -->
+  <!-- Automatic Overdue Invoice Reminders | InvoiceVelo -->
   <url>
-    <loc>https://www.invoicevelo.com/product/analytics.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <loc>https://www.invoicevelo.com/product/reminders.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/analytics.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/analytics.html"/>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/analytics.png</image:loc></image:image>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/reminders.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/reminders.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/reminders.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
   </url>
   <!-- P&amp;L, A/R Aging, Sales Tax &amp; 1099 Reports | InvoiceVelo -->
   <url>
     <loc>https://www.invoicevelo.com/product/reports.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/reports.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/reports.html"/>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/reports.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
   </url>
-  <!-- Automatic Overdue Invoice Reminders | InvoiceVelo -->
+  <!-- Vendor Management &amp; 1099-NEC Tracking | InvoiceVelo -->
   <url>
-    <loc>https://www.invoicevelo.com/product/reminders.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/reminders.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/reminders.html"/>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/reminders.png</image:loc></image:image>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
-  </url>
-  <!-- Invoicing for Contractors &amp; Freelancers | InvoiceVelo -->
-  <url>
-    <loc>https://www.invoicevelo.com/solutions.html</loc>
-    <lastmod>2026-12-05T22:32:00+00:00</lastmod>
+    <loc>https://www.invoicevelo.com/product/vendors.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/solutions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/solutions.html"/>
-    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/solutions.png</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/product/vendors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/product/vendors.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/og/vendors.png</image:loc></image:image>
     <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
   </url>
-  <!-- Contact InvoiceVelo: Sales, Support &amp; Billing Questions -->
+  <!-- Form 1099-NEC: A Small Business Guide | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/1099-nec-guide.html</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/1099-nec-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/1099-nec-guide.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-1099.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+  </url>
+  <!-- Zelle, Venmo, ACH or Card: How to Choose Payment Methods -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/accepting-zelle-venmo-ach.html</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/accepting-zelle-venmo-ach.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/accepting-zelle-venmo-ach.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/income.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+  </url>
+  <!-- Accounts Receivable, Explained for Small Business Owners -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/accounts-receivable-basics.html</loc>
+    <lastmod>2026-06-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/accounts-receivable-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/accounts-receivable-basics.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-ar-aging.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+  </url>
+  <!-- The A/R Aging Report: How to Read It and Act on It -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/ar-aging-report.html</loc>
+    <lastmod>2026-05-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/ar-aging-report.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/ar-aging-report.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-ar-aging.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+  </url>
+  <!-- Find Your Most Profitable Customers and Services -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/best-customers-products.html</loc>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/best-customers-products.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/best-customers-products.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/analytics.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- Bookkeeping Basics for Small Business Owners | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/bookkeeping-basics.html</loc>
+    <lastmod>2026-01-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/bookkeeping-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/bookkeeping-basics.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/income.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- The 15-Minute Weekly Bookkeeping Routine | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/bookkeeping-weekly-routine.html</loc>
+    <lastmod>2026-08-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/bookkeeping-weekly-routine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/bookkeeping-weekly-routine.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+  </url>
+  <!-- How to Build a Simple Cash Flow Forecast | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/cash-flow-forecast.html</loc>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/cash-flow-forecast.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/cash-flow-forecast.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/analytics.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- The Cash Flow Gap: Why Profitable Businesses Run Out of Money -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/cash-flow-gap.html</loc>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/cash-flow-gap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/cash-flow-gap.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/analytics.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging.webp</image:loc></image:image>
+  </url>
+  <!-- Cash vs. Accrual Accounting: Which One Fits Your Business? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/cash-vs-accrual-accounting.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/cash-vs-accrual-accounting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/cash-vs-accrual-accounting.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-pl.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- Cash vs. Accrual Basis for Sales Tax Reporting | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/cash-vs-accrual-sales-tax.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/cash-vs-accrual-sales-tax.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/cash-vs-accrual-sales-tax.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-sales-tax.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+  </url>
+  <!-- What to Do About Invoices That Are 90+ Days Late -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/collecting-old-invoices.html</loc>
+    <lastmod>2026-07-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/collecting-old-invoices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/collecting-old-invoices.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-ar-aging.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+  </url>
+  <!-- Combined Sales Tax Rates: State, County and City Explained -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/combined-sales-tax-rates.html</loc>
+    <lastmod>2026-07-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/combined-sales-tax-rates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/combined-sales-tax-rates.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/new-invoice.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- How to Convert an Estimate Into an Invoice (Without Retyping) -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/convert-estimate-to-invoice.html</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/convert-estimate-to-invoice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/convert-estimate-to-invoice.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+  </url>
+  <!-- Customer Statements: What They Are and When to Send One -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/customer-statements.html</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/customer-statements.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/customer-statements.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-statement.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging.webp</image:loc></image:image>
+  </url>
+  <!-- How to Ask for a Deposit (and How Much to Charge) -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/deposits-upfront.html</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/deposits-upfront.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/deposits-upfront.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/new-invoice.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-ar-aging.webp</image:loc></image:image>
+  </url>
+  <!-- Discounts, Shipping, Fees and Sales Tax: What's Taxable? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/discounts-shipping-sales-tax.html</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/discounts-shipping-sales-tax.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/discounts-shipping-sales-tax.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoice-pdf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+  </url>
+  <!-- How to Follow Up on an Estimate (Without Being Pushy) -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/estimate-follow-up.html</loc>
+    <lastmod>2026-09-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/estimate-follow-up.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/estimate-follow-up.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+  </url>
+  <!-- Estimate vs. Quote vs. Bid: What's the Difference? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/estimate-vs-quote-vs-bid.html</loc>
+    <lastmod>2026-02-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/estimate-vs-quote-vs-bid.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/estimate-vs-quote-vs-bid.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/products.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+  </url>
+  <!-- How to File a Sales Tax Return: A Step-by-Step Walkthrough -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/filing-sales-tax-return.html</loc>
+    <lastmod>2026-06-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/filing-sales-tax-return.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/filing-sales-tax-return.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-sales-tax.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- What a Good Small Business Financial Dashboard Shows -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/financial-dashboard.html</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/financial-dashboard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/financial-dashboard.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+  </url>
+  <!-- Hiring Your First Employee or Subcontractor: The Money Side -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/hiring-first-employee-or-sub.html</loc>
+    <lastmod>2026-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/hiring-first-employee-or-sub.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/hiring-first-employee-or-sub.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-1099.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+  </url>
+  <!-- How Small Businesses Improve With Invoicing and Bookkeeping Software -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/how-small-businesses-improve-with-invoicing-software.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/how-small-businesses-improve-with-invoicing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/how-small-businesses-improve-with-invoicing-software.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
+  </url>
+  <!-- How to Charge Sales Tax on an Invoice (With Examples) -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/how-to-charge-sales-tax-on-invoice.html</loc>
+    <lastmod>2026-02-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/how-to-charge-sales-tax-on-invoice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/how-to-charge-sales-tax-on-invoice.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/new-invoice.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- 12 Ways to Get Paid Faster as a Small Business | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/how-to-get-paid-faster.html</loc>
+    <lastmod>2026-01-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/how-to-get-paid-faster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/how-to-get-paid-faster.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+  </url>
+  <!-- How to Price Your Services So You Actually Make Money -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/how-to-price-your-services.html</loc>
+    <lastmod>2026-04-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/how-to-price-your-services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/how-to-price-your-services.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/products.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+  </url>
+  <!-- How to Write an Estimate That Wins the Job | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/how-to-write-an-estimate.html</loc>
+    <lastmod>2026-01-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/how-to-write-an-estimate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/how-to-write-an-estimate.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/products.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+  </url>
+  <!-- How to Write an Invoice That Gets Paid | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/how-to-write-an-invoice.html</loc>
+    <lastmod>2026-01-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/how-to-write-an-invoice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/how-to-write-an-invoice.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/new-invoice.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- Independent Contractor vs. Employee: How to Tell the Difference -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/independent-contractor-vs-employee.html</loc>
+    <lastmod>2026-03-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/independent-contractor-vs-employee.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/independent-contractor-vs-employee.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-1099.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+  </url>
+  <!-- Invoice Numbering: Simple Systems That Keep Your Books Clean -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/invoice-numbering.html</loc>
+    <lastmod>2026-03-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/invoice-numbering.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/invoice-numbering.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- Draft, Sent, Viewed, Paid: How to Track Invoice Status -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/invoice-statuses.html</loc>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/invoice-statuses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/invoice-statuses.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- Invoice vs. Estimate vs. Receipt: What's the Difference? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/invoice-vs-estimate-vs-receipt.html</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/invoice-vs-estimate-vs-receipt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/invoice-vs-estimate-vs-receipt.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoice-pdf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- Invoicing for Cleaning Businesses: Recurring Clients Made Simple -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/invoicing-for-cleaning-business.html</loc>
+    <lastmod>2026-04-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/invoicing-for-cleaning-business.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/invoicing-for-cleaning-business.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/customers.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+  </url>
+  <!-- Invoicing for Contractors and Home Services: A Complete Guide -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/invoicing-for-contractors.html</loc>
+    <lastmod>2026-03-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/invoicing-for-contractors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/invoicing-for-contractors.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoice-pdf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+  </url>
+  <!-- Invoicing for Freelancers and Consultants | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/invoicing-for-freelancers-consultants.html</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/invoicing-for-freelancers-consultants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/invoicing-for-freelancers-consultants.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoice-pdf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+  </url>
+  <!-- Invoicing for Landscapers and Lawn Care Businesses -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/invoicing-for-landscapers.html</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/invoicing-for-landscapers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/invoicing-for-landscapers.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/materials.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+  </url>
+  <!-- Invoicing for Photographers, Designers and Creatives -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/invoicing-for-photographers-creatives.html</loc>
+    <lastmod>2026-07-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/invoicing-for-photographers-creatives.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/invoicing-for-photographers-creatives.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/new-invoice.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+  </url>
+  <!-- Job Costing Basics: Know What Every Job Really Makes -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/job-costing-basics.html</loc>
+    <lastmod>2026-06-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/job-costing-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/job-costing-basics.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/materials.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- Late Fees on Invoices: What's Fair and What's Legal -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/late-fees.html</loc>
+    <lastmod>2026-05-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/late-fees.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/late-fees.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoice-pdf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+  </url>
+  <!-- Markup vs. Margin: The Difference That Costs Businesses Money -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/markup-vs-margin.html</loc>
+    <lastmod>2026-05-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/markup-vs-margin.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/markup-vs-margin.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/products.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+  </url>
+  <!-- How to Track Materials Costs (and Stop Losing Margin) -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/materials-cost-tracking.html</loc>
+    <lastmod>2026-07-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/materials-cost-tracking.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/materials-cost-tracking.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/materials.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- Operating Coverage: Does Your Income Cover Your Costs? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/operating-coverage.html</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/operating-coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/operating-coverage.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/analytics.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- How to Follow Up on an Overdue Invoice (With Templates) -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/overdue-invoice-follow-up.html</loc>
+    <lastmod>2026-02-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/overdue-invoice-follow-up.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/overdue-invoice-follow-up.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/reminders.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+  </url>
+  <!-- How to Handle Partial Payments and Deposits on Invoices -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/partial-payments-deposits.html</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/partial-payments-deposits.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/partial-payments-deposits.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- The Payment Reminder Schedule That Actually Works -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/payment-reminder-schedule.html</loc>
+    <lastmod>2026-03-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/payment-reminder-schedule.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/payment-reminder-schedule.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/reminders.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-statement.webp</image:loc></image:image>
+  </url>
+  <!-- Net 30, Net 15, Due on Receipt: Payment Terms Explained -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/payment-terms-explained.html</loc>
+    <lastmod>2026-04-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/payment-terms-explained.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/payment-terms-explained.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/new-invoice.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- Why Every Small Business Needs a Product &amp; Service Catalog -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/product-catalog-small-business.html</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/product-catalog-small-business.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/product-catalog-small-business.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/products.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+  </url>
+  <!-- How to Make a Professional Invoice PDF Your Customers Trust -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/professional-invoice-pdf.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/professional-invoice-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/professional-invoice-pdf.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoice-pdf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- How to Read a Profit and Loss Statement | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/profit-and-loss-statement.html</loc>
+    <lastmod>2026-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/profit-and-loss-statement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/profit-and-loss-statement.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-pl.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+  </url>
+  <!-- Profit vs. Cash Flow: Why They're Not the Same | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/profit-vs-cash-flow.html</loc>
+    <lastmod>2026-03-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/profit-vs-cash-flow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/profit-vs-cash-flow.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/analytics.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- Quarterly Estimated Taxes for the Self-Employed -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/quarterly-estimated-taxes.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/quarterly-estimated-taxes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/quarterly-estimated-taxes.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+  </url>
+  <!-- How to Raise Your Prices Without Losing Customers -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/raise-prices.html</loc>
+    <lastmod>2026-09-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/raise-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/raise-prices.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/products.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
+  </url>
+  <!-- Receipts and Record Keeping: What to Keep and for How Long -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/receipts-record-keeping.html</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/receipts-record-keeping.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/receipts-record-keeping.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/expenses.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- How to Record Business Income Correctly | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/record-income.html</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/record-income.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/record-income.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/income.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/income-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- Recurring Expenses: How to Track and Trim Them | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/recurring-expenses.html</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/recurring-expenses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/recurring-expenses.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/expenses.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- What Is Run Rate, and How Should a Small Business Use It? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/run-rate.html</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/run-rate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/run-rate.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/analytics.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- Sales Tax Basics for Small Businesses in the US -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/sales-tax-basics-small-business.html</loc>
+    <lastmod>2026-01-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/sales-tax-basics-small-business.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/sales-tax-basics-small-business.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-sales-tax.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- Sales Tax Exemption Certificates: A Practical Guide -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/sales-tax-exemption-certificates.html</loc>
+    <lastmod>2026-04-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/sales-tax-exemption-certificates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/sales-tax-exemption-certificates.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/customers.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/customers-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- 10 Common Sales Tax Mistakes Small Businesses Make -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/sales-tax-mistakes.html</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/sales-tax-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/sales-tax-mistakes.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-sales-tax.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/new-invoice.webp</image:loc></image:image>
+  </url>
+  <!-- Sales Tax Nexus Explained: Where Do You Have to Collect? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/sales-tax-nexus.html</loc>
+    <lastmod>2026-05-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/sales-tax-nexus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/sales-tax-nexus.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-sales-tax.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- Schedule C Expense Categories, Explained in Plain English -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/schedule-c-expense-categories.html</loc>
+    <lastmod>2026-03-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/schedule-c-expense-categories.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/schedule-c-expense-categories.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-pl.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- Planning for a Seasonal Business: Smoothing the Peaks and Valleys -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/seasonal-business-planning.html</loc>
+    <lastmod>2026-10-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/seasonal-business-planning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/seasonal-business-planning.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/analytics.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- Self-Employment Tax, Explained | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/self-employment-tax.html</loc>
+    <lastmod>2026-06-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/self-employment-tax.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/self-employment-tax.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-pl.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+  </url>
+  <!-- Why You Should Separate Business and Personal Finances -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/separate-business-personal.html</loc>
+    <lastmod>2026-04-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/separate-business-personal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/separate-business-personal.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/expenses.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- 9 Signs You've Outgrown Spreadsheets for Invoicing -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/signs-you-outgrew-spreadsheets.html</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/signs-you-outgrew-spreadsheets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/signs-you-outgrew-spreadsheets.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+  </url>
+  <!-- 8 KPIs Every Small Service Business Should Track -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/small-business-kpis.html</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/small-business-kpis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/small-business-kpis.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/analytics.webp</image:loc></image:image>
+  </url>
+  <!-- Moving From Spreadsheets to Bookkeeping Software: A Guide -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/spreadsheet-to-software.html</loc>
+    <lastmod>2026-09-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/spreadsheet-to-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/spreadsheet-to-software.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+  </url>
+  <!-- The Small Business Tax Calendar: Key Federal Dates -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/tax-calendar.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/tax-calendar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/tax-calendar.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/reminders.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+  </url>
+  <!-- Common Tax Deductions for Small Businesses and the Self-Employed -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/tax-deductions-small-business.html</loc>
+    <lastmod>2026-08-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/tax-deductions-small-business.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/tax-deductions-small-business.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/expenses.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+  </url>
+  <!-- Are Services Taxable? Taxable vs. Non-Taxable Services -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/taxable-vs-nontaxable-services.html</loc>
+    <lastmod>2026-03-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/taxable-vs-nontaxable-services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/taxable-vs-nontaxable-services.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/products.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-sales-tax.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- How Much Time Does Invoicing Automation Really Save? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/time-saved-automation.html</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/time-saved-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/time-saved-automation.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/reminders.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
+  </url>
+  <!-- How to Track Business Expenses (A Simple System) -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/track-business-expenses.html</loc>
+    <lastmod>2026-02-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/track-business-expenses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/track-business-expenses.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/expenses.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+  </url>
+  <!-- Vehicle Expenses: Standard Mileage vs. Actual Costs -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/vehicle-expenses.html</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/vehicle-expenses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/vehicle-expenses.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/expenses.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+  </url>
+  <!-- W-9 Forms: When to Request One and What to Do With It -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/w9-forms.html</loc>
+    <lastmod>2026-02-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/w9-forms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/w9-forms.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-1099.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+  </url>
+  <!-- What Is Invoicing Software and How Does It Work? -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/what-is-invoicing-software.html</loc>
+    <lastmod>2026-06-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/what-is-invoicing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/what-is-invoicing-software.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/home.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- What to Include on an Invoice: The Complete Checklist -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/what-to-include-on-an-invoice.html</loc>
+    <lastmod>2026-02-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/what-to-include-on-an-invoice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/what-to-include-on-an-invoice.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoice-pdf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- When Supplier Prices Rise: Protect Your Margins -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/when-supplier-prices-rise.html</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/when-supplier-prices-rise.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/when-supplier-prices-rise.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/materials.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/materials-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/products.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+  </url>
+  <!-- Word and Excel Invoice Templates vs. Invoicing Software -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/word-excel-templates-vs-software.html</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/word-excel-templates-vs-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/word-excel-templates-vs-software.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/invoices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoices-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/invoice-pdf.webp</image:loc></image:image>
+  </url>
+  <!-- How to Work With a CPA or Tax Preparer (and Save on Fees) -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/working-with-cpa.html</loc>
+    <lastmod>2026-09-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/working-with-cpa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/working-with-cpa.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-pl.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+  </url>
+  <!-- The Small Business Year-End Checklist | InvoiceVelo -->
+  <url>
+    <loc>https://www.invoicevelo.com/blog/year-end-checklist.html</loc>
+    <lastmod>2026-07-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/blog/year-end-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.invoicevelo.com/blog/year-end-checklist.html"/>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/og/report-pl.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/invoicevelo-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-pl.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/report-1099-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/reminders.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.invoicevelo.com/assets/img/app/expenses.webp</image:loc></image:image>
+  </url>
+  <!-- Contact InvoiceVelo: Sales, Support &amp; Billing -->
   <url>
     <loc>https://www.invoicevelo.com/contact.html</loc>
-    <lastmod>2026-12-05T22:20:39+00:00</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en-us" href="https://www.invoicevelo.com/contact.html"/>
